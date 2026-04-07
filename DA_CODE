@@ -1,0 +1,6 @@
+CREATE TABLE students (
+    student_id NUMBER PRIMARY KEY,
+    student_name VARCHAR2(50),
+    course VARCHAR2(50),
+    batch VARCHAR2(20)
+);
